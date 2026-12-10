@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/febnotechkolkata-afk/killercoda.git
+    repoURL: https://github.com/jamaludheenum/killercoda
     targetRevision: main
     path: .
   destination:
