@@ -10,9 +10,9 @@ spec:
     - namePattern: "killingcoda"
       images:
         - alias: "killingcoda"
-          imageName: "febnotechkolkata/killingcoda:latest"
+          imageName: "jamaludheenum/killercoda:latest"
           commonUpdateSettings:
             updateStrategy: "digest"
           manifestTargets:
             kustomize:
-              name: "febnotechkolkata/killingcoda"
+              name: "jamaludheenum/killercodaa"
